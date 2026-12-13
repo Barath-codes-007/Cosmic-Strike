@@ -133,3 +133,9 @@ No build step, environment variables, or backend are required for either host â€
 ## Browser Support
 
 Any modern evergreen browser (Chrome, Firefox, Safari, Edge) on desktop or mobile. Requires the Web Audio API and Canvas 2D, both supported everywhere Anthropic-generated code is likely to run. Audio starts after the first user tap/click, per browser autoplay policy.
+
+---
+
+## License
+
+This project is licensed under the MIT License â€” see [LICENSE](./LICENSE).
